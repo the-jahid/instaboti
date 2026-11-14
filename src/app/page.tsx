@@ -161,6 +161,14 @@ export default function Home() {
                 <Icon name={u.icon} className="size-6 text-brand-deep" />
                 <h3 className="mt-4 font-semibold text-ink">{u.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{u.body}</p>
+                {u.href && (
+                  <Link
+                    href={u.href}
+                    className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline"
+                  >
+                    {u.linkLabel} <ArrowRight className="size-3.5" aria-hidden="true" />
+                  </Link>
+                )}
               </li>
             ))}
           </ul>

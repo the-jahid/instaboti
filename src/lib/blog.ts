@@ -10,6 +10,11 @@ import { autoReplyExamples } from "@/content/blog/instagram-auto-reply-message-e
 import { dmAutomation } from "@/content/blog/instagram-dm-automation";
 import { howToMakeChatbot } from "@/content/blog/how-to-make-instagram-chatbot";
 import { isManychatFree } from "@/content/blog/is-manychat-free";
+import { onlineStores } from "@/content/blog/instagram-chatbot-for-online-stores";
+import { restaurants } from "@/content/blog/instagram-chatbot-for-restaurants";
+import { salons } from "@/content/blog/instagram-chatbot-for-salons";
+import { realEstate } from "@/content/blog/instagram-chatbot-for-real-estate";
+import { coaches } from "@/content/blog/instagram-dm-automation-for-coaches";
 
 export type Block =
   | { type: "p"; text: string }
@@ -35,7 +40,7 @@ export type Post = {
   /** The <title>; keep it under about 60 characters. */
   metaTitle: string;
   description: string;
-  tag: "Guide" | "Explainer" | "Comparison" | "Templates";
+  tag: "Guide" | "Explainer" | "Comparison" | "Templates" | "Industry";
   /** ISO dates. `updated` is the day the facts were last checked. */
   published: string;
   updated: string;
@@ -54,7 +59,18 @@ export type Post = {
 
 // Newest first. The blog index, the home page, the sitemap and /llms.txt all
 // read this list.
-export const posts: Post[] = [howToMakeChatbot, dmAutomation, isManychatFree, autoReplyExamples, commentToDm];
+export const posts: Post[] = [
+  onlineStores,
+  restaurants,
+  salons,
+  realEstate,
+  coaches,
+  howToMakeChatbot,
+  dmAutomation,
+  isManychatFree,
+  autoReplyExamples,
+  commentToDm,
+];
 
 export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);

@@ -117,12 +117,13 @@ export const steps = [
   },
 ];
 
-export const industries = [
-  { icon: "Store", title: "E-commerce & fashion", body: "Answer sizing, stock and shipping questions and send product links from comments." },
-  { icon: "Scissors", title: "Salons & beauty", body: "Share prices, show available slots and book appointments from a DM." },
-  { icon: "Utensils", title: "Restaurants & cafés", body: "Send the menu, take reservations and handle delivery questions." },
-  { icon: "House", title: "Real estate", body: "Qualify buyers, share listings and book property viewings automatically." },
-  { icon: "GraduationCap", title: "Coaches & course creators", body: "Deliver lead magnets from comments and sell programs in the DM." },
+// `href` links a use case to its industry guide; `linkLabel` is the link text.
+export const industries: { icon: string; title: string; body: string; href?: string; linkLabel?: string }[] = [
+  { icon: "Store", title: "E-commerce & fashion", body: "Answer sizing, stock and shipping questions and send product links from comments.", href: "/blog/instagram-chatbot-for-online-stores", linkLabel: "Instagram chatbot for online stores" },
+  { icon: "Scissors", title: "Salons & beauty", body: "Share prices, show available slots and book appointments from a DM.", href: "/blog/instagram-chatbot-for-salons", linkLabel: "Instagram chatbot for salons" },
+  { icon: "Utensils", title: "Restaurants & cafés", body: "Send the menu, take reservations and handle delivery questions.", href: "/blog/instagram-chatbot-for-restaurants", linkLabel: "Instagram chatbot for restaurants" },
+  { icon: "House", title: "Real estate", body: "Qualify buyers, share listings and book property viewings automatically.", href: "/blog/instagram-chatbot-for-real-estate", linkLabel: "Instagram chatbot for real estate" },
+  { icon: "GraduationCap", title: "Coaches & course creators", body: "Deliver lead magnets from comments and sell programs in the DM.", href: "/blog/instagram-dm-automation-for-coaches", linkLabel: "Instagram DM automation for coaches" },
   { icon: "Stethoscope", title: "Clinics & wellness", body: "Answer common questions and book consultations around the clock." },
   { icon: "Plane", title: "Travel & hotels", body: "Reply to package and room inquiries and capture travel leads." },
   { icon: "Briefcase", title: "Agencies", body: "Build and manage Instagram chatbots for many client accounts." },
