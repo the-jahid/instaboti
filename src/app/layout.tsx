@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { ClerkProvider } from "@clerk/nextjs";
+import { Analytics } from "@vercel/analytics/next";
 import { Bricolage_Grotesque, Geist } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -60,7 +61,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         data-scroll-behavior="smooth"
         className={`${geistSans.variable} ${display.variable} h-full antialiased`}
       >
-        <body className="min-h-full flex flex-col">{children}</body>
+        <body className="min-h-full flex flex-col">
+          {children}
+          <Analytics />
+        </body>
       </html>
     </ClerkProvider>
   );
