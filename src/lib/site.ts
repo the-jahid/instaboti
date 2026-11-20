@@ -124,7 +124,7 @@ export const industries: { icon: string; title: string; body: string; href?: str
   { icon: "Utensils", title: "Restaurants & cafés", body: "Send the menu, take reservations and handle delivery questions.", href: "/blog/instagram-chatbot-for-restaurants", linkLabel: "Instagram chatbot for restaurants" },
   { icon: "House", title: "Real estate", body: "Qualify buyers, share listings and book property viewings automatically.", href: "/blog/instagram-chatbot-for-real-estate", linkLabel: "Instagram chatbot for real estate" },
   { icon: "GraduationCap", title: "Coaches & course creators", body: "Deliver lead magnets from comments and sell programs in the DM.", href: "/blog/instagram-dm-automation-for-coaches", linkLabel: "Instagram DM automation for coaches" },
-  { icon: "Stethoscope", title: "Clinics & wellness", body: "Answer common questions and book consultations around the clock." },
+  { icon: "Stethoscope", title: "Clinics & wellness", body: "Answer common questions and book consultations around the clock.", href: "/blog/instagram-chatbot-for-dentists", linkLabel: "Instagram chatbot for dentists" },
   { icon: "Plane", title: "Travel & hotels", body: "Reply to package and room inquiries and capture travel leads." },
   { icon: "Briefcase", title: "Agencies", body: "Build and manage Instagram chatbots for many client accounts." },
 ];

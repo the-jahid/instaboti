@@ -15,6 +15,11 @@ import { restaurants } from "@/content/blog/instagram-chatbot-for-restaurants";
 import { salons } from "@/content/blog/instagram-chatbot-for-salons";
 import { realEstate } from "@/content/blog/instagram-chatbot-for-real-estate";
 import { coaches } from "@/content/blog/instagram-dm-automation-for-coaches";
+import { medSpas } from "@/content/blog/instagram-chatbot-for-med-spas";
+import { dentists } from "@/content/blog/instagram-chatbot-for-dentists";
+import { carDealerships } from "@/content/blog/instagram-chatbot-for-car-dealerships";
+import { contractors } from "@/content/blog/instagram-chatbot-for-contractors";
+import { gyms } from "@/content/blog/instagram-chatbot-for-gyms";
 
 export type Block =
   | { type: "p"; text: string }
@@ -60,6 +65,11 @@ export type Post = {
 // Newest first. The blog index, the home page, the sitemap and /llms.txt all
 // read this list.
 export const posts: Post[] = [
+  medSpas,
+  dentists,
+  carDealerships,
+  contractors,
+  gyms,
   onlineStores,
   restaurants,
   salons,
