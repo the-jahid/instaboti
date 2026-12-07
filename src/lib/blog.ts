@@ -20,6 +20,16 @@ import { dentists } from "@/content/blog/instagram-chatbot-for-dentists";
 import { carDealerships } from "@/content/blog/instagram-chatbot-for-car-dealerships";
 import { contractors } from "@/content/blog/instagram-chatbot-for-contractors";
 import { gyms } from "@/content/blog/instagram-chatbot-for-gyms";
+import { manychatAlternatives } from "@/content/blog/manychat-alternatives-for-instagram";
+import { isInstagramAutomationSafe } from "@/content/blog/is-instagram-automation-safe";
+import { instagramDmLimit } from "@/content/blog/instagram-dm-limit";
+import { whatIsInstagramAutomation } from "@/content/blog/what-is-instagram-automation";
+import { storyReplyAutomation } from "@/content/blog/instagram-story-reply-automation";
+import { connectChatgptToInstagram } from "@/content/blog/connect-chatgpt-to-instagram";
+import { instagramMessagingApi } from "@/content/blog/instagram-messaging-api";
+import { dmSalesScripts } from "@/content/blog/instagram-dm-sales-script-examples";
+import { instagramLeadGeneration } from "@/content/blog/instagram-lead-generation";
+import { instagramAiAgent } from "@/content/blog/instagram-ai-agent";
 
 export type Block =
   | { type: "p"; text: string }
@@ -65,6 +75,16 @@ export type Post = {
 // Newest first. The blog index, the home page, the sitemap and /llms.txt all
 // read this list.
 export const posts: Post[] = [
+  manychatAlternatives,
+  isInstagramAutomationSafe,
+  instagramDmLimit,
+  whatIsInstagramAutomation,
+  storyReplyAutomation,
+  connectChatgptToInstagram,
+  instagramMessagingApi,
+  dmSalesScripts,
+  instagramLeadGeneration,
+  instagramAiAgent,
   medSpas,
   dentists,
   carDealerships,
