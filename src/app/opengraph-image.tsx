@@ -16,11 +16,11 @@ export default function OpengraphImage() {
           justifyContent: "space-between",
           padding: 72,
           color: "white",
-          backgroundImage: "linear-gradient(120deg, #fa7e1e 0%, #d62976 45%, #962fbf 75%, #4f5bd5 100%)",
+          backgroundImage: "linear-gradient(150deg, #2f6bff 0%, #0d44e8 50%, #071a6e 100%)",
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 44, fontWeight: 800 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 20, fontSize: 44, fontWeight: 700 }}>
           <div
             style={{
               width: 72,
@@ -38,7 +38,7 @@ export default function OpengraphImage() {
           Instaboti
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-          <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.05, letterSpacing: -2 }}>
+          <div style={{ fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2 }}>
             Instagram AI Chatbot Maker for Business
           </div>
           <div style={{ fontSize: 34, opacity: 0.9 }}>

@@ -109,7 +109,7 @@ function BlockView({ block }: { block: Block }) {
               aria-label={block.caption}
               className={`w-full text-left text-[15px] ${block.head.length > 3 ? "min-w-xl" : block.head.length === 3 ? "min-w-md" : ""}`}
             >
-              <thead className="bg-[#faf6f9] text-ink">
+              <thead className="bg-tint text-ink">
                 <tr>
                   {block.head.map((h, i) => (
                     <th key={i} scope="col" className="px-4 py-3 font-semibold">
@@ -158,7 +158,7 @@ function BlockView({ block }: { block: Block }) {
 
     case "note":
       return (
-        <aside className="rounded-2xl border border-line border-l-4 border-l-brand bg-[#fdf7fa] p-5">
+        <aside className="rounded-2xl border border-line border-l-4 border-l-brand bg-tint p-5">
           {block.title && <p className="font-semibold text-ink">{block.title}</p>}
           <p className={`leading-relaxed text-foreground/85 ${block.title ? "mt-1.5" : ""}`}>
             <Rich text={block.text} />
@@ -169,7 +169,7 @@ function BlockView({ block }: { block: Block }) {
     case "cta":
       return (
         <aside className="brand-gradient rounded-3xl p-6 text-white sm:p-8">
-          <p className="font-display text-2xl font-extrabold tracking-tight">{block.title}</p>
+          <p className="font-display text-2xl font-semibold tracking-tight">{block.title}</p>
           <p className="mt-2 max-w-xl leading-relaxed text-white/90">{block.text}</p>
           <div className="mt-5">
             <StartButton className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-ink shadow-lg transition hover:bg-white/90">

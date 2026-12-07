@@ -52,7 +52,7 @@ export default function BlogIndexPage() {
         <section className="hero-glow">
           <div className="mx-auto max-w-4xl px-4 pt-14 pb-10 sm:px-6 lg:pt-20">
             <p className="text-sm font-semibold tracking-wide text-brand uppercase">Blog</p>
-            <h1 className="font-display mt-3 text-4xl leading-[1.05] font-extrabold tracking-tight text-ink sm:text-5xl">
+            <h1 className="font-display mt-3 text-4xl leading-[1.05] font-semibold tracking-tight text-ink sm:text-5xl">
               Instagram chatbot and DM automation guides
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
@@ -66,9 +66,9 @@ export default function BlogIndexPage() {
           <ul className="space-y-5">
             {posts.map((post) => (
               <li key={post.slug}>
-                <article className="group relative rounded-3xl border border-line bg-card p-6 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-fuchsia-900/5 sm:p-8">
+                <article className="group relative rounded-3xl border border-line bg-card p-6 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-blue-900/5 sm:p-8">
                   <p className="text-xs font-semibold tracking-wide text-brand uppercase">{post.tag}</p>
-                  <h2 className="font-display mt-2 text-2xl font-extrabold tracking-tight text-ink">
+                  <h2 className="font-display mt-2 text-2xl font-semibold tracking-tight text-ink">
                     <Link href={postPath(post)} className="after:absolute after:inset-0">
                       {post.title}
                     </Link>

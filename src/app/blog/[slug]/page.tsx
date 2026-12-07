@@ -82,7 +82,7 @@ function structuredData(post: Post) {
   return jsonLdGraph(graph);
 }
 
-const h2 = "font-display text-2xl font-extrabold tracking-tight text-ink sm:text-3xl";
+const h2 = "font-display text-2xl font-semibold tracking-tight text-ink sm:text-3xl";
 
 export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;
@@ -119,7 +119,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           </nav>
 
           <header className="mt-6">
-            <h1 className="font-display text-3xl leading-[1.1] font-extrabold tracking-tight text-ink sm:text-[2.75rem]">
+            <h1 className="font-display text-3xl leading-[1.1] font-semibold tracking-tight text-ink sm:text-[2.75rem]">
               {post.title}
             </h1>
             <p className="mt-4 text-sm text-muted">
@@ -148,7 +148,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             </ul>
           </section>
 
-          <nav aria-label="On this page" className="mt-8 rounded-2xl bg-[#faf6f9] p-5">
+          <nav aria-label="On this page" className="mt-8 rounded-2xl bg-tint p-5">
             <p className="text-sm font-semibold text-ink">On this page</p>
             <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-[15px] text-muted marker:text-muted/70">
               {post.sections.map((s) => (
@@ -219,7 +219,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           </section>
 
           <section className="brand-gradient mt-14 rounded-3xl px-6 py-10 text-center text-white sm:px-10">
-            <h2 className="font-display mx-auto max-w-xl text-2xl font-extrabold tracking-tight sm:text-3xl">
+            <h2 className="font-display mx-auto max-w-xl text-2xl font-semibold tracking-tight sm:text-3xl">
               Build your Instagram AI chatbot
             </h2>
             <p className="mx-auto mt-3 max-w-lg text-white/90">
@@ -243,7 +243,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
                   <li key={p.slug}>
                     <Link
                       href={postPath(p)}
-                      className="block h-full rounded-2xl border border-line bg-card p-5 transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-fuchsia-900/5"
+                      className="block h-full rounded-2xl border border-line bg-card p-5 transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-900/5"
                     >
                       <p className="text-xs font-semibold tracking-wide text-brand uppercase">{p.tag}</p>
                       <p className="mt-2 font-semibold text-ink">{p.title}</p>

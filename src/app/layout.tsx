@@ -1,19 +1,16 @@
 import type { Metadata, Viewport } from "next";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Analytics } from "@vercel/analytics/next";
-import { Bricolage_Grotesque, Geist } from "next/font/google";
+import { Google_Sans_Flex } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const sans = Google_Sans_Flex({
+  variable: "--font-sans",
   subsets: ["latin"],
-});
-
-const display = Bricolage_Grotesque({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  // Next has no metric overrides for this font yet, so name the fallbacks.
+  adjustFontFallback: false,
+  fallback: ["Helvetica Neue", "Helvetica", "Arial", "sans-serif"],
 });
 
 export const metadata: Metadata = {
@@ -48,7 +45,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#d62976",
+  themeColor: "#0d44e8",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -59,7 +56,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <html
         lang="en"
         data-scroll-behavior="smooth"
-        className={`${geistSans.variable} ${display.variable} h-full antialiased`}
+        className={`${sans.variable} h-full antialiased`}
       >
         <body className="min-h-full flex flex-col">
           {children}

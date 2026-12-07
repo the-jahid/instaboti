@@ -17,7 +17,7 @@ export default function NotFound() {
       <main className="hero-glow flex-1">
         <div className="mx-auto max-w-2xl px-4 py-24 sm:px-6">
           <p className="text-sm font-semibold tracking-wide text-brand uppercase">Error 404</p>
-          <h1 className="font-display mt-3 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
+          <h1 className="font-display mt-3 text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
             We can’t find that page
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-muted">

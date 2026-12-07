@@ -20,16 +20,13 @@ export function HeaderAuth() {
       <SignInButton mode="modal">
         <button
           type="button"
-          className="rounded-full px-3 py-2 text-sm font-medium text-foreground/80 hover:text-foreground sm:px-4"
+          className="px-3 py-2 text-[15px] font-medium text-ink/85 hover:text-ink sm:px-4"
         >
           Log in
         </button>
       </SignInButton>
       <SignUpButton mode="modal">
-        <button
-          type="button"
-          className="brand-gradient rounded-full px-4 py-2 text-sm font-semibold text-white shadow-md shadow-pink-500/20 transition hover:opacity-90"
-        >
+        <button type="button" className="btn-primary h-9 px-4 text-[15px]">
           Start free
         </button>
       </SignUpButton>

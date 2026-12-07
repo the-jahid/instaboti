@@ -14,12 +14,12 @@ export function blogOgImage({ tag, title }: { tag: string; title: string }) {
           justifyContent: "space-between",
           padding: 72,
           color: "white",
-          backgroundImage: "linear-gradient(120deg, #fa7e1e 0%, #d62976 45%, #962fbf 75%, #4f5bd5 100%)",
+          backgroundImage: "linear-gradient(150deg, #2f6bff 0%, #0d44e8 50%, #071a6e 100%)",
           fontFamily: "sans-serif",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", fontSize: 44, fontWeight: 800 }}>Instaboti</div>
+          <div style={{ display: "flex", fontSize: 44, fontWeight: 700 }}>Instaboti</div>
           <div
             style={{
               display: "flex",
@@ -34,7 +34,7 @@ export function blogOgImage({ tag, title }: { tag: string; title: string }) {
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-          <div style={{ display: "flex", fontSize: 62, fontWeight: 800, lineHeight: 1.1, letterSpacing: -1.5 }}>
+          <div style={{ display: "flex", fontSize: 62, fontWeight: 700, lineHeight: 1.1, letterSpacing: -1.5 }}>
             {title}
           </div>
           <div style={{ display: "flex", fontSize: 30, opacity: 0.9 }}>Instagram AI chatbot maker for business</div>
